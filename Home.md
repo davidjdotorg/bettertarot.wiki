@@ -1,0 +1,5 @@
+Welcome to the bettertarot wiki!  I started writing my own guidebook in March of 2020.  I do what I call a 'weekly pull' and then review one card a day.  I research the card and the ancient meanings behind it.  I have encouraged others to do so on various social media platforms.
+
+It is my hope that people write their own guidebooks and develop their own intuition through the use of this site.  Feel free to take mine and start from there.  I purposely kept each file as a standalone file and incorporated nothing dynamic.  This was to maintain a card's "personality" within the site.  This is a labor of love.
+
+I will be continually updating this.  My goal is to get the layout the same across all 78 cards.  I will then start adding other features.
