@@ -4,4 +4,4 @@ Welcome to the bettertarot wiki!  I started writing my own guidebook in March of
 
 It is my hope that people write their own guidebooks and develop their own intuition through the use of this site.  Feel free to take mine and start from there.  I purposely kept each file as a standalone file and incorporated nothing dynamic.  This was to maintain a card's "personality" within the site.  This is a labor of love.
 
-I will be continually updating this.  My goal is to get the layout the same across all 78 cards.  I will then start adding other features.
+And some updates have happened! I have the random card puller done.  I'm going to try to pass an attribute out of rando when the redirect happens that determines upright or reversed.
